@@ -1,0 +1,161 @@
+# ===========================
+# Node.js y NPM
+# ===========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+.pnp
+.pnp.js
+
+# ===========================
+# Variables de entorno
+# ===========================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.development
+.env.production
+
+# ===========================
+# Build y Dist
+# ===========================
+dist/
+build/
+coverage/
+.umi/
+.umi-production/
+
+# ===========================
+# IDEs y Editores
+# ===========================
+.idea/
+.vscode/settings.json
+*.swp
+*.swo
+*~
+
+# ===========================
+# Sistema Operativo
+# ===========================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ===========================
+# Archivos temporales
+# ===========================
+tmp/
+temp/
+*.tmp
+*.temp
+*.log
+.cache/
+.sass-cache/
+
+# ===========================
+# Archivos comprimidos
+# ===========================
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.tar
+
+# ===========================
+# Archivos específicos del proyecto
+# ===========================
+# Archivos de configuración sensibles
+config/database.js
+
+# Templates y archivos de descarga
+templates/*.zip
+templates/**/*.zip
+
+# Archivos de imágenes temporales o de trabajo
+*.xcf
+*.psd
+
+# ===========================
+# Testing
+# ===========================
+coverage/
+.nyc_output/
+jest-coverage/
+
+# ===========================
+# Documentación generada
+# ===========================
+docs/_build/
+
+# ===========================
+# Internationalization
+# ===========================
+src/locales/_build/
+src/locales/**/*.js
+
+# ===========================
+# Específico para React/Frontend
+# ===========================
+# production builds
+/build
+/public/build
+
+# ===========================
+# Específico para backend
+# ===========================
+# Archivos subidos por usuarios
+uploads/
+public/uploads/
+
+# ===========================
+# Git
+# ===========================
+*.orig
+*.rej
+
+# ===========================
+# Otros
+# ===========================
+*.pid
+*.seed
+*.pid.lock
+.grunt
+lib-cov
+.nyc_output
+.node_repl_history
+.npm
+.eslintcache
+.stylelintcache
