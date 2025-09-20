@@ -1,0 +1,57 @@
+@use "../custom" as *;
+@use "../components/mixins" as *;
+
+.news {
+  padding: 4rem 0;
+
+  button {
+    text-transform: capitalize;
+  }
+}
+
+.news-box {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  margin-bottom: 1.2rem;
+  border-top: 0.5rem solid lighten($primary, 20%);
+
+  .news-info {
+    background-color: rgba($primary, 0.75);
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    visibility: hidden;
+
+    .caption {
+      position: absolute;
+      top: 40%;
+      text-align: center;
+      width: 100%;
+      color: $white;
+
+      h4 {
+        text-transform: uppercase;
+        display: block;
+      }
+    }
+  }
+  &:hover {
+    img {
+      transform: scale(1.5);
+      @include transitionProperty;
+    }
+    .news-info {
+      opacity: 1;
+      visibility: visible;
+      @include transitionProperty;
+
+      .caption {
+        background-color: rgba($primary, 0.85);
+      }
+    }
+  }
+}

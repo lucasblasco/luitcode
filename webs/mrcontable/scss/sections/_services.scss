@@ -1,0 +1,67 @@
+@use "../custom" as *;
+
+.services {
+  padding: 1rem 0;
+
+  &__content {
+    padding: 1rem;
+    margin-top: 0;
+    width: 95%;
+
+    p {
+      font-size: 0.8rem;
+
+      @include media-breakpoint-up(lg) {
+        font-size: 1.05rem;
+      }
+    }
+
+    span {
+      font-size: 0.7rem;
+      font-weight: 500;
+      text-transform: uppercase;
+
+      @include media-breakpoint-up(lg) {
+        font-size: 0.9rem;
+      }
+    }
+
+    .icon {
+      font-size: 1.5rem;
+      color: $primary;
+
+      @include media-breakpoint-up(lg) {
+        font-size: 2.5rem;
+      }
+    }
+  }
+
+  &__pic {
+    max-width: 100%;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    opacity: 0.7;
+    margin: 2rem;
+  }
+
+  img {
+    width: 100%;
+    object-fit: contain;
+  }
+
+  .services__order-col {
+    display: flex;
+  }
+
+  .services__order-col1 {
+    order: 1;
+  }
+
+  .services__order-col2 {
+    order: 1;
+
+    @include media-breakpoint-up(lg) {
+      order: 2;
+    }
+  }
+}

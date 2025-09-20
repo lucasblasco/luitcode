@@ -1,0 +1,150 @@
+@use "../custom" as *;
+
+.display-2 {
+  text-transform: uppercase;
+  font-family: $font-family;
+
+  &--intro {
+    font-weight: 500;
+    font-family: $font-family;
+    color: rgba($primary, 0.95);
+  }
+
+  &--description {
+    font-size: 1.1rem;
+    display: block;
+    text-transform: none;
+    color: rgba($primary, 0.95);
+    margin-top: 0.5rem;
+
+    @include media-breakpoint-up(lg) {
+      font-size: 1.4rem;
+      margin-top: 1.2rem;
+      display: inline-block;
+    }
+  }
+
+  &--typed-out {
+    overflow: hidden;
+    border-right: 0.05em solid lighten($color: $yellow, $amount: 10);
+    color: lighten($color: $yellow, $amount: 10);
+    white-space: nowrap;
+    width: 0;
+    animation: typing 1.5s steps(20, end) infinite, blinking 1.2s infinite;
+  }
+
+  &--typed-out-d1 {
+    overflow: hidden;
+    border-right: 0.05em solid lighten($color: $yellow, $amount: 10);
+    color: lighten($color: $yellow, $amount: 10);
+    white-space: nowrap;
+    width: 0;
+    animation: typing 1.5s steps(20, end) infinite, blinking 1.2s infinite;
+    animation-delay: 1.5s;
+  }
+
+  &--typed-out-d2 {
+    overflow: hidden;
+    border-right: 0.05em solid lighten($color: $yellow, $amount: 10);
+    color: lighten($color: $yellow, $amount: 10);
+    white-space: nowrap;
+    width: 0;
+    animation: typing 1.5s steps(20, end) infinite, blinking 1.2s infinite;
+    animation-delay: 3s;
+  }
+
+  &--typed-out-d3 {
+    overflow: hidden;
+    border-right: 0.05em solid lighten($color: $yellow, $amount: 10);
+    color: lighten($color: $yellow, $amount: 10);
+    white-space: nowrap;
+    width: 0;
+    animation: typing 1.5s steps(20, end) infinite, blinking 1.2s infinite;
+    animation-delay: 4.5s;
+  }
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes blinking {
+  from {
+    border-color: transparent;
+  }
+  to {
+    border-color: lighten($color: $yellow, $amount: 10);
+  }
+}
+
+// HEADING LINE
+.heading-line::before {
+  content: "";
+  width: 10rem;
+  height: 0.1rem;
+  display: block;
+  margin: 0 auto;
+  background-color: $secondary;
+}
+.heading-line::after {
+  content: "";
+  width: 2rem;
+  padding-top: 0.5rem;
+  height: 0.2rem;
+  display: block;
+  margin: 0 auto;
+  margin-bottom: 1rem;
+  background-color: $secondary;
+}
+
+// DISPLAY 3
+.display-3 {
+  font-family: $font-family;
+
+  &--title {
+    font-size: 1.8rem;
+    font-weight: 400;
+    font-family: $font-family;
+    background-color: rgba($secondary, 0.95);
+    background-clip: text;
+    margin: 0.5rem 0 1.25rem;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    @include media-breakpoint-up(lg) {
+      font-size: 2rem;
+    }
+  }
+}
+
+// BORDER RIGHT
+.border-right {
+  border-right: 0;
+
+  @include media-breakpoint-up(sm) {
+    border-right: 0.1rem solid $gray-300;
+    height: 100%;
+  }
+}
+
+// GRADIENT BG
+.gradient {
+  background: linear-gradient(rgba($primary, 0.95), rgba($secondary, 0.95));
+}
+
+.paragraph {
+  font-size: 1.05rem;
+}
+
+.text-align {
+  text-align: justify;
+
+  @include media-breakpoint-up(lg) {
+    text-align: left;
+  }
+}

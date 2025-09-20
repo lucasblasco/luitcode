@@ -100,9 +100,12 @@ temp/
 # Archivos de configuración sensibles
 config/database.js
 
-# Templates y archivos de descarga
-templates/*.zip
-templates/**/*.zip
+# Templates - excluir toda la carpeta
+templates/
+
+# Archivos de descarga comprimidos
+*.zip
+**/*.zip
 
 # Archivos de imágenes temporales o de trabajo
 *.xcf

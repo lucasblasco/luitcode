@@ -1,0 +1,62 @@
+@use "../custom" as *;
+@use "../components/mixins" as *;
+
+.intro-section {
+  background-color: $secondary;
+  height: 100vh;
+  margin-bottom: 10rem;
+  padding: 1rem 0 0 0;
+  width: 100%;
+
+  a {
+    text-decoration: none;
+  }
+
+  @include media-breakpoint-up(lg) {
+    padding: 10rem 0 0 0;
+  }
+}
+
+.intros {
+  margin-bottom: 1rem;
+
+  button {
+    margin: auto;
+  }
+
+  @include media-breakpoint-up(lg) {
+    margin-bottom: 0;
+
+    button {
+      margin: 0;
+    }
+  }
+
+  .intro-img {
+    background-image: url(../../images/arts/intro-section-illustration.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 45vh;
+
+    border: $primary 0.2rem solid;
+    border-top-left-radius: 10rem;
+    border-bottom-right-radius: 20rem;
+    position: relative;
+
+    opacity: 0.6;
+
+    @include media-breakpoint-up(lg) {
+      height: 28.125rem;
+      top: 2.5rem;
+    }
+  }
+}
+
+.button-hidden {
+  display: none;
+
+  @include media-breakpoint-up(lg) {
+    display: block;
+  }
+}

@@ -1,0 +1,31 @@
+export const types = {
+  authChekingFinish: "[Auth] Finish cheking login",
+  authStartLogin: "[Auth] Start login",
+  authLogin: "[Auth] Login",
+  authStartRegister: "[Auth] Start register",
+  authStartTokenRenew: "[Auth] Start token renew",
+  authLogout: "[Auth] Logout",
+
+  customerStartCreate: "[Customer] Start create",
+  customerCreated: "[Customer] Customer created",
+  customerSetActive: "[Customer] Set active",
+  customerClearActive: "[Customer] Clear active",
+  customerLoaded: "[Customer] Customers loaded",
+  customerDeleted: "[Customer] Customer deleted",
+  customerUpdated: "[Customer] Customer updated",
+
+  fileSelected: "[File] File selected",
+  fileClearSelection: "[File] Clear selection",
+  fileLoading: "[File] Start upload",
+  fileUploaded: "[File] File uploaded",
+  fileLoaded: "[File] Start loaded",
+  fileFinishLoading: "[File] Finish loading",
+  fileDeleted: "[File] File deleted",
+
+  voucherStartLoading: "[Voucher] Start loading",
+  voucherFinishLoading: "[Voucher] Finish loading",
+  voucherLoaded: "[Voucher] Vouchers loaded",
+  voucherChangeFilter: "[Voucher] Filter change",
+  voucherClearFilter: "[Voucher] Filter clear",
+  voucherClearAll: "[Voucher] Clear all",
+};
